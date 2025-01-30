@@ -91,7 +91,7 @@ class PrestaShopWebService(object):
 
     MIN_COMPATIBLE_VERSION = '1.4.0.17'
     # 4th version number is to avoid constant version changes
-    MAX_COMPATIBLE_VERSION = '1.7.8.999'
+    MAX_COMPATIBLE_VERSION = '8.2.0'
 
     def __init__(self, api_url, api_key, debug=False, session=None,
                  verbose=False):
